@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - Ultimate Gaming Guide</title>
+  <!-- Link to main CSS file for general styling -->
+  <link rel="stylesheet" href="main.css" />
+  <!-- Link to contact page specific CSS file -->
+  <link rel="stylesheet" href="contact.css" />
+  <!-- Font Awesome CDN for social media icons and UI elements -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- Main header containing site logo and navigation menu -->
+  <header>
+    <div class="container">
+      <!-- Site branding/logo text -->
+      <div class="logo">Ultimate Gaming Guide</div>
+      <!-- Primary navigation with Contact page marked as active -->
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="pc.html">PC Gaming</a></li>
+          <li><a href="console.html">Console Gaming</a></li>
+          <li><a href="vr.html">VR Gaming</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page banner section with main heading for Contact page -->
+  <section class="page-banner">
+    <div class="banner-content">
+      <h1>Contact Us</h1>
+      <p>Questions, suggestions or collaboration inquiries? Reach out below.</p>
+    </div>
+  </section>
+
+  <!-- Main content section containing contact form and information -->
+  <section class="section">
+    <div class="container">
+      <!-- Section title for the contact form area -->
+      <div class="section-title left-aligned">
+        <h2>Get In Touch</h2>
+      </div>
+
+      <!-- Two-column layout with contact form and sidebar -->
+      <div class="content-grid">
+        <!-- Left column containing the contact form -->
+        <div class="main-content">
+          <!-- Contact form with inline styling for demonstration -->
+          <form id="contactForm" action="#" method="post" style="display:block; gap:15px;">
+            <!-- Name input field -->
+            <label style="display:block; margin-bottom:8px;">Name</label>
+            <input name="name" type="text" placeholder="Your name" style="width:100%; padding:12px; border-radius:6px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.02); color:var(--light-text);" required>
+
+            <!-- Email input field -->
+            <label style="display:block; margin-top:12px; margin-bottom:8px;">Email</label>
+            <input name="email" type="email" placeholder="you@example.com" style="width:100%; padding:12px; border-radius:6px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.02); color:var(--light-text);" required>
+
+            <!-- Message textarea field -->
+            <label style="display:block; margin-top:12px; margin-bottom:8px;">Message</label>
+            <textarea name="message" rows="6" placeholder="Tell us what's up..." style="width:100%; padding:12px; border-radius:6px; border:1px solid rgba(255,255,255,0.08); background:rgba(255,255,255,0.02); color:var(--light-text);" required></textarea>
+
+            <!-- Submit button -->
+            <button type="submit" class="btn" style="margin-top:15px;">Send Message</button>
+            <!-- Note explaining that this is a static form -->
+            <p style="margin-top:12px; color:var(--gray-text);">Note: This form is static. To actually deliver messages you need a form backend or a service like Formspree, Netlify Forms, or EmailJS.</p>
+          </form>
+        </div>
+
+        <!-- Right sidebar with contact information and social links -->
+        <aside class="sidebar">
+          <!-- Widget containing contact information -->
+          <div class="sidebar-widget">
+            <h3>Contact Info</h3>
+            <p>Email: info@ultimategamingguide.example</p>
+            <p>Support hours: Mon–Fri 9:00–17:00</p>
+          </div>
+
+          <!-- Widget containing social media links -->
+          <div class="sidebar-widget">
+            <h3>Follow Us</h3>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-discord"></i></a>
+              <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Site footer with simplified branding and copyright -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <!-- Footer branding section with site name and tagline -->
+        <div class="footer-logo">
+          <h3>Ultimate Gaming Guide</h3>
+          <p>Your trusted source for gaming platform information.</p>
+        </div>
+      </div>
+      <!-- Copyright notice at bottom of footer -->
+      <div class="copyright">
+        <p>© 2025 Ultimate Gaming Guide. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript for handling form submission prevention in demo -->
+  <script>
+    // Simple form submit prevention for static demo
+    document.getElementById('contactForm')?.addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('This is a demo form. To send messages, connect a form service (Formspree, EmailJS, Netlify Forms).');
+    });
+  </script>
+</body>
+</html>
